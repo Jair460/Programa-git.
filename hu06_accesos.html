@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Control de Accesos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="encabezado">
+    <div class="sesion">SESIÓN USUARIO<br>XXXXXX XXXXXXX</div>
+    <div class="titulo">CONTROL DE ACCESOS</div>
+    <img src="logo_construmade.png" alt="Logo Construmade" height="60">
+  </header>
+  <form class="formulario">
+    <label for="nombre">Nombre completo</label><input type="text" id="nombre">
+    <label for="cc">CC</label><input type="text" id="cc">
+    <label for="cargo">Cargo</label><input type="text" id="cargo">
+    <label for="perfil">Perfil</label>
+    <select id="perfil">
+      <option value="">Seleccione</option>
+      <option value="administrador">Administrador</option>
+      <option value="asesor">Asesor</option>
+      <option value="inventario">Inventario</option>
+    </select>
+    <h3>Lista de funcionarios</h3>
+    <table>
+      <tr><th>CC</th><th>Nombre</th><th>Ciudad</th><th>Área</th><th>Cargo</th><th>Perfil</th></tr>
+      <tr><td>xxxx</td><td></td><td></td><td></td><td></td><td></td></tr>
+    </table>
+    <div class="botones"><button>Guardar</button><button>Regresar</button><
